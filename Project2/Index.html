@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adventurers Of Fantazio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Adventurers Of Fantazio</h1>
+
+<p>
+A fantasy RPG interface showing party management,
+exploration, and adventure progress.
+</p>
+
+<a class="github-link" href="https://github.com/flameshot45" target="_blank">
+    View My GitHub
+</a>
+
+</header>
+<!-- Menu Gui -->
+<nav class="menu">
+    <ul>
+        <li class="active">Items</li>
+        <li>Equipment</li>
+        <li>Abilities</li>
+        <li>Quests</li>
+        <li>Status</li>
+        <li>Map</li>
+        <li>Config</li>
+    </ul>
+</nav>
+
+<script>
+
+let seconds = 0;
+
+function updateGameTime(){
+
+    seconds++;
+
+    let hours = Math.floor(seconds / 3600);
+    let minutes = Math.floor((seconds % 3600) / 60);
+    let remainingSeconds = seconds % 60;
+
+
+    hours = String(hours).padStart(2,"0");
+    minutes = String(minutes).padStart(2,"0");
+    remainingSeconds = String(remainingSeconds).padStart(2,"0");
+
+
+    document.getElementById("game-time").textContent =
+    `${hours}:${minutes}:${remainingSeconds}`;
+}
+
+
+setInterval(updateGameTime,1000);
+
+</script>
+
+<!-- Party Tab -->
+<section class="party">
+
+    <div class="member left">
+        <img src="https://cdna.artstation.com/p/assets/images/images/083/735/036/4k/tara-williamson-witchicon.jpg?1736677703" alt="Kezess">
+        <div class="stats">
+            <div class="hp">HP 145 / 145</div>
+            <div class="mana">Mana 100 / 100</div>
+            <div class="Level">LVL 5 </div>
+        </div>
+    </div>
+
+    <div class="member center">
+        <img src="https://cdnb.artstation.com/p/assets/images/images/083/735/041/large/tara-williamson-kobold.jpg?1736677720" alt="Grimul">
+        <div class="stats">
+            <div class="hp">HP 185 / 185</div>
+            <div class="mana">Mana 120 / 120</div>
+            <div class="Level">LVL 6 </div>
+        </div>
+    </div>
+
+    <div class="member right">
+        <img src="https://cdna.artstation.com/p/assets/images/images/083/915/776/4k/tara-williamson-kuo-toa.jpg?1737076489" alt="Shinra">
+        <div class="stats">
+            <div class="hp">HP 130 / 130</div>
+            <div class="mana">Mana 150 / 150</div>
+            <div class="Level">LVL 5 </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- Right HUD -->
+<aside class="hud">
+
+    <div class="location">
+        <h3>The Old Grotto</h3>
+    </div>
+
+    <div class="money">
+        <span>Money</span>
+        <h2>$12,450</h2>
+    </div>
+
+    <div class="time" id="game-time">
+    00:00:00
+</div>
+
+</aside>

@@ -1,0 +1,449 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:#081320;
+    color:white;
+    overflow:hidden;
+}
+
+
+/* LEFT MENU */
+
+.menu{
+    position:absolute;
+    left:40px;
+    top:80px;
+}
+
+.menu ul{
+    list-style:none;
+}
+
+.menu li{
+    font-size:32px;
+    padding:18px 0;
+    color:#d8d8d8;
+    transition:.3s;
+}
+
+.menu .active{
+    color:#6ea8ff;
+    font-weight:bold;
+}
+
+
+/* PARTY */
+
+.party{
+    position:absolute;
+    width:650px;
+    height:500px;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+}
+
+
+.member{
+    position:absolute;
+    width:180px;
+    text-align:center;
+}
+
+
+.member img{
+    width:170px;
+    height:220px;
+    border-radius:10px;
+}
+
+
+.left{
+    left:0;
+    bottom:70px;
+}
+
+
+.center{
+    left:235px;
+    top:0;
+}
+
+
+.right{
+    right:0;
+    bottom:70px;
+}
+
+
+
+/* HP / MANA */
+
+.stats{
+    margin-top:10px;
+    background:#0f213d;
+    border:2px solid #4aa8ff;
+    padding:10px;
+}
+
+
+.hp{
+    color:#49ff72;
+    margin-bottom:6px;
+}
+
+
+.mana{
+    color:#42b7ff;
+}
+
+
+
+/* RIGHT HUD */
+
+.hud{
+    position:absolute;
+    right:40px;
+    top:80px;
+    text-align:right;
+}
+
+
+.location{
+    margin-bottom:40px;
+}
+
+
+.money{
+    margin-bottom:50px;
+}
+
+
+.money span{
+    font-size:20px;
+    color:#cccccc;
+}
+
+
+.money h2{
+    font-size:42px;
+    color:#ffd34d;
+}
+
+
+.time{
+    font-size:32px;
+    border:2px solid white;
+    padding:12px 25px;
+    display:inline-block;
+    
+    
+/* GUI HOVER EFFECTS */
+
+
+/* MENU HOVER */
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.menu li:hover{
+    color:white;
+    transform:translateX(12px);
+    text-shadow:0 0 10px #6ea8ff;
+}
+
+
+/* PARTY MEMBER HOVER */
+
+.member{
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+.member:hover{
+    transform:scale(1.08);
+}
+
+
+/* CHARACTER IMAGE GLOW */
+
+.member img{
+    transition:.3s;
+}
+
+
+.member img:hover{
+    border:3px solid #6ea8ff;
+    box-shadow:0 0 20px #6ea8ff;
+}
+
+
+
+/* STATS BOX HOVER */
+
+.stats{
+    transition:.3s;
+}
+
+
+.member:hover .stats{
+    border-color:#49ff72;
+    box-shadow:0 0 15px rgba(73,255,114,0.5);
+}
+
+
+
+/* LOCATION HOVER */
+
+.location{
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+.location:hover{
+    color:#6ea8ff;
+    transform:scale(1.05);
+}
+
+
+
+/* MONEY HOVER */
+
+.money{
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+.money:hover{
+    transform:scale(1.08);
+}
+
+
+.money:hover h2{
+    text-shadow:0 0 15px #ffd34d;
+}
+
+
+
+/* TIME HOVER */
+
+.time{
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+.time:hover{
+
+    border-color:#6ea8ff;
+    color:#6ea8ff;
+    box-shadow:0 0 15px #6ea8ff;
+
+}
+
+
+ 
+ /* Bold Bottom Text */
+
+
+header{
+
+    position:absolute;
+
+    bottom:40PX;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:700px;
+
+    text-align:center;
+
+    z-index:5;
+
+}
+
+
+
+header h1{
+
+    font-size:42px;
+
+    color:#6ea8ff;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 10px #6ea8ff,
+    0 0 20px #4aa8ff;
+
+    margin-bottom:10px;
+
+}
+
+
+
+header p{
+
+    font-size:16px;
+
+    color:#d8d8d8;
+
+    line-height:1.6;
+
+    background:rgba(15,33,61,0.8);
+
+    border:1px solid #4aa8ff;
+
+    border-radius:15px;
+
+    padding:12px 20px;
+
+    box-shadow:
+    0 0 15px rgba(74,168,255,0.4);
+
+
+}
+
+
+ /*@MEDIA PORTION */
+
+@media screen and (max-width: 900px){
+
+    .menu{
+
+        left:20px;
+        top:60px;
+
+    }
+
+
+    .menu li{
+
+        font-size:24px;
+
+    }
+
+
+
+    .party{
+
+        width:100%;
+        height:auto;
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:20px;
+
+        position:absolute;
+
+        top:50%;
+
+    }
+
+
+
+    .member{
+
+        position:relative;
+
+        left:auto;
+        right:auto;
+        top:auto;
+        bottom:auto;
+
+    }
+
+
+
+    .member img{
+
+        width:140px;
+        height:180px;
+
+    }
+
+
+
+    .hud{
+
+        right:20px;
+
+        top:20px;
+
+    }
+
+
+
+    .money h2{
+
+        font-size:30px;
+
+    }
+
+
+
+    header{
+
+        width:90%;
+
+        bottom:20px;
+
+    }
+
+
+
+    header h1{
+
+        font-size:30px;
+
+    }
+
+
+
+    header p{
+
+        font-size:13px;
+
+    }
+
+}
+
+/* GITHUB LINK */
+
+.github-link{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 25px;
+    color:#49ff72;
+    background:#0f213d;
+    border:2px solid #49ff72;
+    border-radius:20px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+
+.github-link:hover{
+    color:white;
+    background:#49ff72;
+    transform:scale(1.1);
+}
